@@ -1,0 +1,29 @@
+body{
+    background: linear-gradient(#d52929,#3527c5,#51dc23);
+    height: 94vh;
+}
+h2{
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: right;
+    margin: 30px;
+}
+p{
+    background-color: white;
+    border-radius: 30px;
+    width: 700px;
+    padding: 30px;
+    margin-left: 600px;
+    font-size: 20px;
+    color: #3527c5;
+}
+a{
+    color: white;
+    text-decoration: none;
+    font-size: xx-large;
+}
+button{
+    background-color: #3527c5;
+    border-radius: 20px;
+    padding: 20px;
+}
